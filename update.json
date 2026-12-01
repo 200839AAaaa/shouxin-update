@@ -1,1 +1,1 @@
-{"versionCode":10,"versionName":"0.9.0","url":"https://cdn.jsdelivr.net/gh/200839AAaaa/shouxin-update@main/shouxin.apk","notes":"应用体检升级：未备案/无签名报备、色情充值特征、存储权限组合、使用时长；新增浏览器守护：浏览时悬浮盯屏，命中色情站点强制退出浏览器，按次数阶梯锁定 5/15/30/60 分钟"}
+{"url":"https://cdn.jsdelivr.net/gh/200839AAaaa/shouxin-update@main/shouxin.apk","versionName":"0.10.0","notes":"补三个漏洞：1) 不可卸载（设备管理器+设备所有者锁死卸载）2) 守护改为选时长开启、只能等倒计时结束，没有密码和紧急退出 3) 应用体检改名应用防护，去掉选包，新装 App 自动检测，不合规直接挂起、点开也用不了","versionCode":11}
