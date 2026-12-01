@@ -1,1 +1,1 @@
-{"versionCode":8,"versionName":"0.7.1","url":"https://cdn.jsdelivr.net/gh/200839AAaaa/shouxin-update@main/shouxin.apk","notes":"默认走自己的仓库更新源；jsDelivr 与 raw 互为备份，一条不通自动换另一条"}
+{"versionCode":10,"versionName":"0.9.0","url":"https://cdn.jsdelivr.net/gh/200839AAaaa/shouxin-update@main/shouxin.apk","notes":"应用体检升级：未备案/无签名报备、色情充值特征、存储权限组合、使用时长；新增浏览器守护：浏览时悬浮盯屏，命中色情站点强制退出浏览器，按次数阶梯锁定 5/15/30/60 分钟"}
