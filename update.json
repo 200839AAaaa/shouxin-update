@@ -1,1 +1,1 @@
-{"versionCode":7,"versionName":"0.7.0","url":"https://cdn.jsdelivr.net/gh/200839AAaaa/shouxin-update@main/shouxin.apk","notes":"内置 64311 条名单 + 关键词识别 + 名单同步 + 应用内自更新"}
+{"versionCode":8,"versionName":"0.7.1","url":"https://cdn.jsdelivr.net/gh/200839AAaaa/shouxin-update@main/shouxin.apk","notes":"默认走自己的仓库更新源；jsDelivr 与 raw 互为备份，一条不通自动换另一条"}
