@@ -1,1 +1,1 @@
-{"url":"https://cdn.jsdelivr.net/gh/200839AAaaa/shouxin-update@main/shouxin.apk","versionName":"0.11.0","notes":"开机自启修好：① 守护时段没走完的话，开机自动把防护接回来（VPN 服务自己起）② 开机自动把守心摆到前台；③ 关机期间的记录、倒计时都按真实时间结算","versionCode":12}
+{"url":"https://cdn.jsdelivr.net/gh/200839AAaaa/shouxin-update@main/shouxin.apk","versionName":"0.12.0","versionCode":13,"notes":"设置页锁死：只留版本与更新，规则随版本走；下载提速：自动选最快线路+4段并行；新增页面内容判定，直连IP的站也能拦"}
