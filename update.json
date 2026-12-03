@@ -1,1 +1,1 @@
-{"url":"https://cdn.jsdelivr.net/gh/200839AAaaa/shouxin-update@main/shouxin.apk","versionName":"0.10.0","notes":"补三个漏洞：1) 不可卸载（设备管理器+设备所有者锁死卸载）2) 守护改为选时长开启、只能等倒计时结束，没有密码和紧急退出 3) 应用体检改名应用防护，去掉选包，新装 App 自动检测，不合规直接挂起、点开也用不了","versionCode":11}
+{"url":"https://cdn.jsdelivr.net/gh/200839AAaaa/shouxin-update@main/shouxin.apk","versionName":"0.11.0","notes":"开机自启修好：① 守护时段没走完的话，开机自动把防护接回来（VPN 服务自己起）② 开机自动把守心摆到前台；③ 关机期间的记录、倒计时都按真实时间结算","versionCode":12}
