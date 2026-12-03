@@ -1,1 +1,1 @@
-{"url":"https://cdn.jsdelivr.net/gh/200839AAaaa/shouxin-update@main/shouxin.apk","versionName":"0.12.0","versionCode":13,"notes":"设置页锁死：只留版本与更新，规则随版本走；下载提速：自动选最快线路+4段并行；新增页面内容判定，直连IP的站也能拦"}
+{"notes":"设置页锁死只留版本与更新；下载提速：自动选最快线路+4段并行；新增页面内容判定，直连IP/无域名的站也能拦，并加了后台轮询防漏判","versionCode":13,"url":"https://cdn.jsdelivr.net/gh/200839AAaaa/shouxin-update@main/shouxin.apk","versionName":"0.12.0"}
